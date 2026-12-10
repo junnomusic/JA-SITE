@@ -13,18 +13,19 @@
   items.forEach(function (el) { io.observe(el); });
 })();
 
-// Point the main download button at the visitor's OS.
+// Checkout link. Paste the Lemon Squeezy checkout URL here once the product exists.
+var HOZONE_BUY_URL = '';
+
 (function () {
-  var btn = document.getElementById('dl-auto');
-  if (!btn) return;
-  var ua = navigator.userAgent || '';
-  var mac = /Macintosh|Mac OS X/.test(ua) && !/iPhone|iPad/.test(ua);
-  var win = /Windows/.test(ua);
-  if (mac) {
-    btn.href = btn.dataset.mac;
-    btn.querySelector('.label').textContent = 'Mac版をダウンロード';
-  } else if (win) {
-    btn.href = btn.dataset.win;
-    btn.querySelector('.label').textContent = 'Windows版をダウンロード';
-  }
+  document.querySelectorAll('.js-buy').forEach(function (a) {
+    if (HOZONE_BUY_URL) {
+      a.href = HOZONE_BUY_URL;
+      a.target = '_blank';
+      a.rel = 'noopener';
+    } else {
+      a.textContent = '近日発売';
+      a.classList.add('is-soon');
+      a.removeAttribute('href');
+    }
+  });
 })();

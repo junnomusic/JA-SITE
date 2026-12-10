@@ -197,3 +197,18 @@ footer .brand span { font-size: 13px; }
   .product .body { padding: 28px; }
   .wrap { padding: 0 16px; }
 }
+
+/* Buy */
+.buy { max-width: 560px; margin: 0 auto; padding: 36px 36px 28px; text-align: center; }
+.buy-price { display: flex; flex-direction: column; align-items: center; gap: 6px; margin-bottom: 20px; }
+.buy-name { font-size: 13px; letter-spacing: .3em; color: var(--dim); }
+.buy-yen { font-size: clamp(40px, 6vw, 56px); font-weight: 900; color: var(--amber); line-height: 1; font-variant-numeric: tabular-nums; }
+.buy-yen small { font-size: 13px; font-weight: 700; color: var(--dim); margin-left: 6px; }
+.buy-list { list-style: none; padding: 0; margin: 0 auto 26px; display: inline-flex; flex-direction: column; gap: 9px; text-align: left; }
+.buy-list li { padding-left: 22px; position: relative; }
+.buy-list li::before { content: ""; position: absolute; left: 2px; top: .55em; width: 8px; height: 8px; border-radius: 50%; background: var(--amber); box-shadow: 0 0 8px var(--amber); }
+.buy .btn { min-width: 240px; justify-content: center; }
+.btn.is-soon { opacity: .55; cursor: default; pointer-events: none; }
+.buy-note { margin: 16px 0 0; font-size: 12px; color: var(--dim); }
+.screw.bl { bottom: 10px; left: 10px; } .screw.br { bottom: 10px; right: 10px; }
+@media (max-width: 560px) { .buy { padding: 30px 20px 24px; } .buy .btn { min-width: 0; width: 100%; } }
