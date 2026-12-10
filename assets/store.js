@@ -8,10 +8,11 @@
     if (onSale(p)) return '<span class="price"><s>' + yen(p.price) + '</s><b>' + yen(p.salePrice) + '</b></span>';
     return '<span class="price"><b>' + yen(p.price) + '</b></span>';
   };
-  var buyUrl = function (p) { return p.payhip ? 'https://payhip.com/b/' + p.payhip : ''; };
+  // Not purchasable until the installers are out (available !== false).
+  var buyUrl = function (p) { return p.payhip && p.available !== false ? 'https://payhip.com/b/' + p.payhip : ''; };
 
   function wirePayhip(products) {
-    if (!products.some(function (p) { return p.payhip; })) return;
+    if (!products.some(function (p) { return buyUrl(p); })) return;
     if (document.querySelector('script[src*="payhip.com/payhip.js"]')) return;
     var s = document.createElement('script');
     s.src = 'https://payhip.com/payhip.js';
