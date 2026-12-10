@@ -30,7 +30,7 @@ body {
   line-height: 1.75;
   -webkit-font-smoothing: antialiased;
 }
-img { max-width: 100%; display: block; }
+img { max-width: 100%; height: auto; display: block; }
 a { color: var(--amber); text-decoration: none; }
 a:hover { color: var(--amber-2); }
 .wrap { max-width: var(--max); margin: 0 auto; padding: 0 24px; }
