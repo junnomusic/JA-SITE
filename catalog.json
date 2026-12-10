@@ -8,7 +8,7 @@
       "windows": "https://github.com/junnomusic/ja-site/releases/latest/download/JurassicAudio-Connect-Windows-Setup.exe",
       "mac": "https://github.com/junnomusic/ja-site/releases/latest/download/JurassicAudio-Connect-macOS.pkg"
     },
-    "available": false
+    "available": true
   },
   "categories": [
     {
@@ -37,7 +37,7 @@
       "tagline": "MIDIパターンを保存して、いつでもドラッグでDAWへ。",
       "description": "弾いたフレーズをワンクリックで保存して、いつでもドラッグでDAWへ。ピアノやドラムの音で試聴でき、その場でノートも直せます。",
       "version": "1.0.0",
-      "released": "2026-12-15",
+      "released": "2026-12-10",
       "price": 2980,
       "salePrice": 0,
       "saleLabel": "",
@@ -62,7 +62,7 @@
           "{VST3}/Hozone.vst3"
         ]
       },
-      "available": false
+      "available": true
     }
   ]
 }
