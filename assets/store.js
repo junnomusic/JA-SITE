@@ -96,8 +96,33 @@
     el.hidden = false;
   }
 
+  // Download buttons stay disabled ("準備中") until the installers are on the
+  // Releases page: set "available": true in catalog.json once they are.
+  function soon(a, label) {
+    a.innerHTML = label;
+    a.classList.add('is-soon');
+    a.removeAttribute('href');
+  }
+
+  function wireDownloads(byId) {
+    document.querySelectorAll('.js-dl').forEach(function (a) {
+      var p = byId[a.dataset.product];
+      if (!p) return;
+      if (p.available === false) { soon(a, '準備中 <small>まもなく公開</small>'); return; }
+      var url = (p.downloads || {})[a.dataset.os];
+      if (url) a.href = url;
+    });
+  }
+
   function connectLinks(cat) {
     var c = cat.connect || {};
+    if (c.available === false) {
+      document.querySelectorAll('.js-connect').forEach(function (a) { soon(a, '準備中 <small>まもなく公開</small>'); });
+      var a0 = document.getElementById('connect-auto');
+      if (a0) soon(a0, '<span class="label">まもなく公開</span>');
+      document.querySelectorAll('.js-connect-version').forEach(function (el) { if (c.version) el.textContent = c.version; });
+      return;
+    }
     document.querySelectorAll('.js-connect').forEach(function (a) {
       var url = (c.downloads || {})[a.dataset.os];
       if (url) a.href = url;
@@ -124,6 +149,7 @@
       renderGrid(cat);
       renderSaleBanner(cat);
       connectLinks(cat);
+      wireDownloads(byId);
       wireBuyButtons(byId);
       wirePayhip(cat.products);
     })

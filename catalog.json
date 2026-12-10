@@ -7,13 +7,26 @@
     "downloads": {
       "windows": "https://github.com/junnomusic/ja-site/releases/latest/download/JurassicAudio-Connect-Windows-Setup.exe",
       "mac": "https://github.com/junnomusic/ja-site/releases/latest/download/JurassicAudio-Connect-macOS.pkg"
-    }
+    },
+    "available": false
   },
   "categories": [
-    { "id": "plugin", "name": "プラグイン" },
-    { "id": "app", "name": "アプリ" },
-    { "id": "sound", "name": "サウンド" },
-    { "id": "midi", "name": "MIDI素材" }
+    {
+      "id": "plugin",
+      "name": "プラグイン"
+    },
+    {
+      "id": "app",
+      "name": "アプリ"
+    },
+    {
+      "id": "sound",
+      "name": "サウンド"
+    },
+    {
+      "id": "midi",
+      "name": "MIDI素材"
+    }
   ],
   "products": [
     {
@@ -28,7 +41,9 @@
       "price": 2980,
       "salePrice": 0,
       "saleLabel": "",
-      "badges": ["NEW"],
+      "badges": [
+        "NEW"
+      ],
       "page": "hozone.html",
       "image": "assets/img/hozone-main.jpg",
       "payhip": "",
@@ -39,9 +54,15 @@
         "mac": "https://github.com/junnomusic/ja-site/releases/latest/download/Hozone-macOS-Installer.pkg"
       },
       "detect": {
-        "windows": ["{VST3}\\Hozone.vst3"],
-        "mac": ["{AU}/Hozone.component", "{VST3}/Hozone.vst3"]
-      }
+        "windows": [
+          "{VST3}\\Hozone.vst3"
+        ],
+        "mac": [
+          "{AU}/Hozone.component",
+          "{VST3}/Hozone.vst3"
+        ]
+      },
+      "available": false
     }
   ]
 }
