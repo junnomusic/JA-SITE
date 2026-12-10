@@ -21,13 +21,13 @@
   <div class="wrap">
     <a class="brand" href="./"><img src="assets/img/mark.png" alt=""><span>JURASSIC <b>AUDIO</b></span></a>
     <nav class="nav">
-      <a class="hide-sm" href="#features">FEATURES</a>
-      <a href="#buy">BUY</a>
-      <a href="#download">DOWNLOAD</a>
-      <a href="#support">SUPPORT</a>
+      <a href="./#store">STORE</a>
+      <a href="connect.html">CONNECT</a>
+      <a class="hide-sm" href="support.html">SUPPORT</a>
     </nav>
   </div>
 </header>
+<div id="sale" class="salebar" hidden></div>
 
 <div class="hero">
   <div class="wrap">
@@ -37,7 +37,7 @@
       <p style="font-size:clamp(20px,2.4vw,28px);font-weight:900;margin:8px 0 0;">MIDIパターンを保存して、<br>いつでもドラッグでDAWへ。</p>
       <p class="lead" style="margin-top:18px;">いいフレーズが浮かんだら、ワンクリックでストック。曲をつくるときは、つかんで落とすだけ。</p>
       <div class="cta">
-        <a class="btn btn-amber" href="#buy">購入する <small>¥2,980</small></a>
+        <a class="btn btn-amber" href="#buy">購入する <small class="js-price" data-product="hozone">¥2,980</small></a>
         <a class="btn btn-ghost" href="#download">ダウンロード</a>
       </div>
       <p class="note">Version 1.0.0 · Windows 10/11 (VST3) · macOS 11+ (AU / VST3, Apple Silicon / Intel)</p>
@@ -128,7 +128,7 @@
     <div class="buy card metal rv"><i class="screw tl"></i><i class="screw tr"></i><i class="screw bl"></i><i class="screw br"></i>
       <div class="buy-price">
         <span class="buy-name en">HOZONE</span>
-        <span class="buy-yen">¥2,980<small>税込</small></span>
+        <span class="buy-yen js-price" data-product="hozone">¥2,980</span><span class="buy-sale js-sale-note" data-product="hozone" hidden></span><small class="buy-tax">税込</small>
       </div>
       <ul class="buy-list">
         <li>Windows（VST3）と Mac（AU / VST3）の両方</li>
@@ -136,8 +136,8 @@
         <li>今後のアップデート無料</li>
         <li>購入後すぐにライセンスキーがメールで届きます</li>
       </ul>
-      <a class="btn btn-amber js-buy" href="#buy">購入する</a>
-      <p class="buy-note">決済は Lemon Squeezy（クレジットカード・PayPal など）。クーポンコードは購入画面で入力できます。</p>
+      <a class="btn btn-amber js-buy" data-product="hozone" href="#buy">購入する</a>
+      <p class="buy-note">決済は Payhip（クレジットカード・PayPal）。クーポンコードは購入画面で入力できます。</p>
     </div>
   </div>
 </section>
@@ -147,7 +147,7 @@
     <div class="head rv">
       <p class="eyebrow">Download</p>
       <h2>ダウンロード</h2>
-      <p class="lead">インストーラーを開いて、画面の案内に沿って進めるだけです。初めて開いたときに、購入したライセンスキーを入力します。</p>
+      <p class="lead"><a href="connect.html">JurassicAudio Connect</a> からインストールするのがかんたんです。インストーラーを直接ダウンロードすることもできます。初めて開いたときに、購入したライセンスキーを入力します。</p>
     </div>
     <div class="dl">
       <div class="card metal rv"><i class="screw tl"></i><i class="screw tr"></i>
@@ -248,11 +248,23 @@
 
 <footer>
   <div class="wrap">
-    <a class="brand" href="./"><img src="assets/img/mark.png" alt="" style="width:26px;height:26px;"><span>JURASSIC <b>AUDIO</b></span></a>
-    <p style="margin:0;">© 2026 JurassicAudio. VST is a trademark of Steinberg Media Technologies GmbH. Logic Pro and GarageBand are trademarks of Apple Inc.</p>
+    <div class="fcol">
+      <a class="brand" href="./"><img src="assets/img/mark.png" alt="" style="width:26px;height:26px;"><span>JURASSIC <b>AUDIO</b></span></a>
+      <p style="margin:12px 0 0;">音楽をつくる時間を、もっと音楽に。</p>
+    </div>
+    <nav class="fnav">
+      <a href="./#store">ストア</a>
+      <a href="connect.html">JurassicAudio Connect</a>
+      <a href="support.html">サポート・よくある質問</a>
+      <a href="legal.html">特定商取引法に基づく表記</a>
+      <a href="legal.html#privacy">プライバシーポリシー</a>
+      <a href="legal.html#terms">利用規約</a>
+    </nav>
   </div>
+  <div class="wrap fine">© 2026 JurassicAudio. VST is a trademark of Steinberg Media Technologies GmbH. Logic Pro and GarageBand are trademarks of Apple Inc.</div>
 </footer>
 
 <script src="assets/site.js"></script>
+<script src="assets/store.js"></script>
 </body>
 </html>

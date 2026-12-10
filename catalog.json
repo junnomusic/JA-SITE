@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "base": "https://junnomusic.github.io/ja-site/",
+  "currency": "JPY",
+  "connect": {
+    "version": "1.0.0",
+    "downloads": {
+      "windows": "https://github.com/junnomusic/ja-site/releases/latest/download/JurassicAudio-Connect-Windows-Setup.exe",
+      "mac": "https://github.com/junnomusic/ja-site/releases/latest/download/JurassicAudio-Connect-macOS.pkg"
+    }
+  },
+  "categories": [
+    { "id": "plugin", "name": "プラグイン" },
+    { "id": "app", "name": "アプリ" },
+    { "id": "sound", "name": "サウンド" },
+    { "id": "midi", "name": "MIDI素材" }
+  ],
+  "products": [
+    {
+      "id": "hozone",
+      "name": "Hozone",
+      "type": "plugin",
+      "formats": "VST3 / AU",
+      "tagline": "MIDIパターンを保存して、いつでもドラッグでDAWへ。",
+      "description": "弾いたフレーズをワンクリックで保存して、いつでもドラッグでDAWへ。ピアノやドラムの音で試聴でき、その場でノートも直せます。",
+      "version": "1.0.0",
+      "released": "2026-12-15",
+      "price": 2980,
+      "salePrice": 0,
+      "saleLabel": "",
+      "badges": ["NEW"],
+      "page": "hozone.html",
+      "image": "assets/img/hozone-main.jpg",
+      "payhip": "",
+      "licensed": true,
+      "maxDevices": 3,
+      "downloads": {
+        "windows": "https://github.com/junnomusic/ja-site/releases/latest/download/Hozone-Windows-Setup.exe",
+        "mac": "https://github.com/junnomusic/ja-site/releases/latest/download/Hozone-macOS-Installer.pkg"
+      },
+      "detect": {
+        "windows": ["{VST3}\\Hozone.vst3"],
+        "mac": ["{AU}/Hozone.component", "{VST3}/Hozone.vst3"]
+      }
+    }
+  ]
+}

@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>JurassicAudio</title>
-<meta name="description" content="JurassicAudio — 曲づくりの手間を減らす、音楽制作のためのプラグイン。">
-<meta property="og:title" content="JurassicAudio">
-<meta property="og:description" content="曲づくりの手間を減らす、音楽制作のためのプラグイン。">
+<title>JurassicAudio Store</title>
+<meta name="description" content="JurassicAudio — 音楽をつくる時間を、もっと音楽に。プラグイン・アプリ・サウンドのストア。">
+<meta property="og:title" content="JurassicAudio Store">
+<meta property="og:description" content="JurassicAudio — 音楽をつくる時間を、もっと音楽に。プラグイン・アプリ・サウンドのストア。">
 <meta property="og:image" content="assets/img/hozone-main.jpg">
 <link rel="icon" href="assets/img/favicon.png">
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
@@ -16,54 +16,80 @@
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
-
 <header class="top">
   <div class="wrap">
     <a class="brand" href="./"><img src="assets/img/mark.png" alt=""><span>JURASSIC <b>AUDIO</b></span></a>
     <nav class="nav">
-      <a href="#products">PRODUCTS</a>
-      <a href="hozone.html">HOZONE</a>
-      <a class="hide-sm" href="hozone.html#support">SUPPORT</a>
+      <a class="on" href="./#store">STORE</a>
+      <a href="connect.html">CONNECT</a>
+      <a class="hide-sm" href="support.html">SUPPORT</a>
     </nav>
   </div>
 </header>
+<div id="sale" class="salebar" hidden></div>
 
 <div class="hero">
   <div class="wrap">
     <div class="rv">
-      <p class="eyebrow">Plug-ins for music makers</p>
+      <p class="eyebrow">JurassicAudio Store</p>
       <h1 class="home-h1"><span class="nw">音楽をつくる時間を、</span><span class="nw">もっと音楽に。</span></h1>
-      <p class="lead" style="margin-top:20px;">JurassicAudio は、曲づくりの面倒な作業を減らすためのプラグインをつくっています。シンプルに、直感的に、すぐ使える道具を。</p>
+      <p class="lead" style="margin-top:20px;">曲づくりの面倒な作業を減らす、プラグインとツールのストア。買ったものは <b style="color:var(--text)">JurassicAudio Connect</b> でまとめてインストール・アップデートできます。</p>
       <div class="cta">
-        <a class="btn btn-amber" href="hozone.html">Hozone を見る</a>
-        <a class="btn btn-ghost" href="hozone.html#buy">Hozone を見る</a>
+        <a class="btn btn-amber" href="#store">プロダクトを見る</a>
+        <a class="btn btn-ghost" href="connect.html">Connect をダウンロード</a>
       </div>
+      <ul class="perks">
+        <li><b>1ライセンスで3台</b>Windows / Mac 混在OK</li>
+        <li><b>アップデート無料</b>買い切りでずっと</li>
+        <li><b>すぐ届く</b>購入後すぐにキーをメール</li>
+      </ul>
     </div>
     <div class="rv">
-      <img class="shot tilt" src="assets/img/hozone-main.jpg" width="1040" height="660" alt="Hozone の画面。保存したMIDIパターンのカード一覧とピアノロール">
+      <img class="shot tilt" src="assets/img/hozone-main.jpg" width="1040" height="660" alt="Hozone の画面">
     </div>
   </div>
 </div>
 
-<section id="products" class="alt">
+<section id="store" class="alt">
+  <div class="wrap">
+    <div class="head rv store-head">
+      <div>
+        <p class="eyebrow">Store</p>
+        <h2>プロダクト</h2>
+      </div>
+      <div id="chips" class="chips" role="tablist" aria-label="カテゴリ"></div>
+    </div>
+    <div id="grid" class="pgrid" data-filter="all">
+      <noscript><p>プロダクト一覧の表示には JavaScript が必要です。<a href="hozone.html">Hozone</a></p></noscript>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap connect-promo">
+    <div class="rv">
+      <p class="eyebrow">JurassicAudio Connect</p>
+      <h2 class="home-h1"><span class="nw">インストールも認証も、</span><span class="nw">ひとつのアプリで。</span></h2>
+      <p class="lead" style="margin-top:16px;">持っているプロダクトのインストール、アップデート、ライセンス認証を Connect がまとめて管理します。新しいバージョンが出たら、ボタン1つで最新に。</p>
+      <div class="cta" style="margin-top:24px;display:flex;gap:12px;flex-wrap:wrap;">
+        <a class="btn btn-amber" href="connect.html">Connect について</a>
+      </div>
+    </div>
+    <div class="rv"><img class="shot" src="assets/img/connect.jpg" width="920" height="300" alt="JurassicAudio Connect の画面"></div>
+  </div>
+</section>
+
+<section class="alt">
   <div class="wrap">
     <div class="head rv">
-      <p class="eyebrow">Products</p>
-      <h2>プロダクト</h2>
+      <p class="eyebrow">How it works</p>
+      <h2>買ってから使うまで</h2>
     </div>
-
-    <a class="product metal rv" href="hozone.html" style="color:inherit;">
-      <div class="media"><img class="shot" src="assets/img/hozone-main.jpg" width="1040" height="660" alt="Hozone の画面"></div>
-      <div class="body">
-        <div class="tag"><span class="new">NEW</span><span>¥2,980</span><span>VST3 / AU</span></div>
-        <h2 class="en" style="letter-spacing:.06em;">HOZONE</h2>
-        <p style="color:var(--amber);font-weight:700;margin:0;">MIDIパターン保存プラグイン</p>
-        <p class="lead" style="font-size:16px;margin:0;">弾いたフレーズをワンクリックで保存して、いつでもドラッグでDAWへ。ピアノやドラムの音で試聴でき、その場でノートも直せます。</p>
-        <span class="btn btn-ghost" style="align-self:flex-start;margin-top:8px;">詳しく見る →</span>
-      </div>
-    </a>
-
-    <div class="soon rv">MORE TOOLS COMING SOON</div>
+    <div class="grid3">
+      <div class="card metal rv"><i class="screw tl"></i><i class="screw tr"></i><div class="ico">01</div><h3>購入する</h3><p>カードや PayPal で決済。クーポンコードもここで使えます。購入後すぐにライセンスキーがメールで届きます。</p></div>
+      <div class="card metal rv"><i class="screw tl"></i><i class="screw tr"></i><div class="ico">02</div><h3>インストール</h3><p>Connect の「インストール」を押すだけ。インストーラーを直接ダウンロードすることもできます。</p></div>
+      <div class="card metal rv"><i class="screw tl"></i><i class="screw tr"></i><div class="ico">03</div><h3>認証して使う</h3><p>届いたキーを貼り付けて認証。1つのキーで自分のPC 3台まで使えます。</p></div>
+    </div>
   </div>
 </section>
 
@@ -80,14 +106,25 @@
     </div>
   </div>
 </section>
-
 <footer>
   <div class="wrap">
-    <a class="brand" href="./"><img src="assets/img/mark.png" alt="" style="width:26px;height:26px;"><span>JURASSIC <b>AUDIO</b></span></a>
-    <p style="margin:0;">© 2026 JurassicAudio. VST is a trademark of Steinberg Media Technologies GmbH.</p>
+    <div class="fcol">
+      <a class="brand" href="./"><img src="assets/img/mark.png" alt="" style="width:26px;height:26px;"><span>JURASSIC <b>AUDIO</b></span></a>
+      <p style="margin:12px 0 0;">音楽をつくる時間を、もっと音楽に。</p>
+    </div>
+    <nav class="fnav">
+      <a href="./#store">ストア</a>
+      <a href="connect.html">JurassicAudio Connect</a>
+      <a href="support.html">サポート・よくある質問</a>
+      <a href="legal.html">特定商取引法に基づく表記</a>
+      <a href="legal.html#privacy">プライバシーポリシー</a>
+      <a href="legal.html#terms">利用規約</a>
+    </nav>
   </div>
+  <div class="wrap fine">© 2026 JurassicAudio. VST is a trademark of Steinberg Media Technologies GmbH. Logic Pro and GarageBand are trademarks of Apple Inc.</div>
 </footer>
 
 <script src="assets/site.js"></script>
+<script src="assets/store.js"></script>
 </body>
 </html>
