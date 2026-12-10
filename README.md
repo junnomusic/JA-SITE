@@ -26,6 +26,10 @@ JurassicAudio のストアサイト（GitHub Pages）。
 | `downloads` | OSごとのインストーラーのURL（Releases） |
 | `detect` | インストール済みか調べる場所（`{VST3}` `{AU}` `{APPS}`） |
 
+| `version` | 最新バージョン。上げると、プラグイン（Hozone 1.0.1以降）と Connect に「新しいバージョンがあります」と出る。**インストーラーを Releases に置いてから**上げること |
+
+**お知らせ（Connect 上部の NEWS 欄）**：トップレベルに `"news": { "text": "Hozone v1.1 公開！", "url": "hozone.html#download" }` を入れると Connect の上部に表示されます。空にすると、セール中の製品があればそのセールを自動で表示します。
+
 **セールのしかた**：Payhip で商品の価格を下げる（または全員に自動で効く割引を作る）→ `catalog.json` の `salePrice` を同じ値にする。サイトの表示と実際の請求額は Payhip 側が正なので、必ず両方そろえてください。
 
 ## 公開
