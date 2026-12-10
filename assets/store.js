@@ -9,7 +9,10 @@
     return '<span class="price"><b>' + yen(p.price) + '</b></span>';
   };
   // Not purchasable until the installers are out (available !== false).
-  var buyUrl = function (p) { return p.payhip && p.available !== false ? 'https://payhip.com/b/' + p.payhip : ''; };
+  // Add ?preview to the URL to try the real buy/download buttons before launch.
+  var preview = /[?&]preview\b/.test(location.search);
+  var isAvailable = function (p) { return preview || p.available !== false; };
+  var buyUrl = function (p) { return p.payhip && isAvailable(p) ? 'https://payhip.com/b/' + p.payhip : ''; };
 
   function wirePayhip(products) {
     if (!products.some(function (p) { return buyUrl(p); })) return;
@@ -109,7 +112,7 @@
     document.querySelectorAll('.js-dl').forEach(function (a) {
       var p = byId[a.dataset.product];
       if (!p) return;
-      if (p.available === false) { soon(a, '準備中 <small>まもなく公開</small>'); return; }
+      if (!isAvailable(p)) { soon(a, '準備中 <small>まもなく公開</small>'); return; }
       var url = (p.downloads || {})[a.dataset.os];
       if (url) a.href = url;
     });
@@ -117,7 +120,7 @@
 
   function connectLinks(cat) {
     var c = cat.connect || {};
-    if (c.available === false) {
+    if (!isAvailable(c)) {
       document.querySelectorAll('.js-connect').forEach(function (a) { soon(a, '準備中 <small>まもなく公開</small>'); });
       var a0 = document.getElementById('connect-auto');
       if (a0) soon(a0, '<span class="label">まもなく公開</span>');

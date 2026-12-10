@@ -19,7 +19,7 @@ JurassicAudio のストアサイト（GitHub Pages）。
 | `id` | 製品コード（ライセンスファイル名にもなる。後から変えない） |
 | `type` | `plugin` / `app` / `sound` / `midi`（ストアの絞り込み） |
 | `price` / `salePrice` | 価格（円）。`salePrice` に値を入れるとセール表示になり、ストア上部にお知らせが出る（0 で通常価格） |
-| `available` | `false` の間はダウンロードボタンが「準備中」、購入ボタンが「近日発売」になる。インストーラーを Releases に置いたら `true` にする（Connect は `connect.available`） |
+| `available` | `false` の間はダウンロードボタンが「準備中」、購入ボタンが「近日発売」になる（URL に `?preview` を付けると公開前でも押せる。例 `hozone.html?preview`）。インストーラーを Releases に置いたら `true` にする（Connect は `connect.available`） |
 | `saleLabel` | セールの説明（例「発売記念セール（12/31まで）」） |
 | `payhip` | Payhip の商品コード（`https://payhip.com/b/XXXX` の XXXX）。空なら「近日発売」 |
 | `licensed` / `maxDevices` | ライセンスキーが必要か / 1キーで認証できる台数 |
